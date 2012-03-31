@@ -6,7 +6,7 @@ Ninject.Web.WebApi provides a base infrastructure for MVC WebAPI applications ba
 * Latest build: [http://teamcity.codebetter.com/viewLog.html?buildTypeId=bt293&buildId=lastSuccessful&tab=artifacts](http://teamcity.codebetter.com/viewLog.html?buildTypeId=bt293&buildId=lastSuccessful&tab=artifacts)
 
 ## Sample Application
-The source code comes with a sample application that demonstrates most of the features of the MVC3 extension. It can be found [here](https://github.com/ninject/ninject.web.webapi/zipball/master) or download it with a git client.
+The source code comes with a sample application that demonstrates most of the features of the WebAPI extension. It can be found [here](https://github.com/ninject/ninject.web.webapi/zipball/master) or download it with a git client.
 
 ## Documentation: 
 * [[Setting up an MVC WebAPI application]]
