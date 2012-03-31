@@ -16,4 +16,3 @@ The source code comes with a sample application that demonstrates most of the fe
 * [[Filter Configurations]]
 * [[Injection of Filter Attributes]]
 * [[Injection of Validators]]
-* [[Unit of work pattern with NHibernate]]
