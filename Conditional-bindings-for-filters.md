@@ -1,34 +1,31 @@
-In the previous examples you have already seen that a filter can be configured by adding one or more With statements to the binding configuration. But some times it is necessary to have different configurations for different actions. In this case it’s possible to get the configuration value from an attribute of the action or controller. The next example shows all new With overloads that come with the WebAPI extension.
+Usually, a filter is applied to a few actions. With the MVC3 extension for Ninject this is done by adding a condition to the filter binding. The available overloads of “When” are a bit different than for other Ninject bindings. Blow you find examples of the available When overloads.
 
 <pre class="syntax brush-csharp">
 ```text
-[Log(LogLevel = Level.Debug)]
-void Index() {}
- 
+// LogFilter is applied to controllers that have the LogAttribute
 this.BindHttpFilter<LogFilter>(FilterScope.Controller)
      .WhenControllerHas<LogAttribute>()
-     .WithConstructorArgumentFromControllerAttribute<LogAttribute>(
-          "logLevel",
-          attribute => attribute.LogLevel);
-// For property injection WithPropertyValueFromControllerAttribute instead
+     .WithConstructorArgument("logLevel", Level.Info);
  
+// LogFilter is applied to actions that have the LogAttribute
 this.BindHttpFilter<LogFilter>(FilterScope.Action)
      .WhenActionHas<LogAttribute>()
-     .WithConstructorArgumentFromActionAttribute<LogAttribute>(
-          "logLevel",
-          attribute => attribute.LogLevel);
-// For property injection WithPropertyValueFromActionAttribute instead
+     .WithConstructorArgument("logLevel", Level.Info);
  
+// LogFilter is applied to all actions of the HomeController
 this.BindHttpFilter<LogFilter>(FilterScope.Action)
-     .WhenActionHas<LogAttribute>()
-     .WithConstructorArgument((
-          "logLevel",
-          (context, controllerContext, actionDescriptor) =>
-               actionDescriptor.ActionName == "Index" ? Level.Info : Level.Warn);
+     .WhenControllerTypeIs<HomeController>()
+     .WithConstructorArgument("logLevel", Level.Info);
+ 
+// LogFilter is applied to all Index actions
+this.BindHttpFilter(FilterScope.Action)
+     .When((controllerContext,  actionDescriptor) =>
+                actionDescriptor.ActionName == "Index")
+     .WithConstructorArgument("logLevel", Level.Info);
 ```
 </pre>
 
 Further Information on this topic:
 
 * [[Dependency Injection for filters]]
-* [[Conditional bindings for filters]]
+* [[Filter Configurations]]
