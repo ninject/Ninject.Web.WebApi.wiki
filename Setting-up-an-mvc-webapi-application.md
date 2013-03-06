@@ -1,1 +1,3 @@
-This extension is based on Ninject.Web.Common. Please read its [documentation](https://github.com/ninject/Ninject.Web.Common/wiki/Setting-up-an-IIS-hosted-web-application) for basic information how to setup a IIS hosted WebAPI.
+This extension is based on Ninject.Web.Common. The documentation of this package contains two chapters about how to setup a web application. Please choose the link that fits you needs:
+* [Setting up an IIS hosted web application](https://github.com/ninject/Ninject.Web.Common/wiki/Setting-up-an-IIS-hosted-web-application)
+* [Setting up a self hosted web application](https://github.com/ninject/Ninject.Web.Common/wiki/Setting-up-a-self-hosted-web-application)
