@@ -3,7 +3,7 @@ Ninject.Web.WebApi provides a base infrastructure for MVC WebAPI applications ba
 
 ## Binaries
 * Current release: [http://code.google.com/p/ninject2/downloads/list?q=Ninject.Web.WebApi](http://code.google.com/p/ninject2/downloads/list?q=Ninject.Web.WebApi)
-* Latest build: [http://teamcity.codebetter.com/viewLog.html?buildTypeId=bt293&buildId=lastSuccessful&tab=artifacts](http://teamcity.codebetter.com/viewLog.html?buildTypeId=bt293&buildId=lastSuccessful&tab=artifacts)
+* Latest build: [https://teamcity.bbv.ch/viewLog.html?buildTypeId=bt40&buildId=lastSuccessful&tab=artifacts](https://teamcity.bbv.ch/viewLog.html?buildTypeId=bt40&buildId=lastSuccessful&tab=artifacts)
 
 ## Sample Application
 The source code comes with a sample application that demonstrates most of the features of the WebAPI extension. It can be found [here](https://github.com/ninject/ninject.web.webapi/zipball/master) or download it with a git client.
