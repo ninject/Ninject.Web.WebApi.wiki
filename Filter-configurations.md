@@ -32,3 +32,4 @@ Further Information on this topic:
 
 * [[Dependency Injection for filters]]
 * [[Conditional bindings for filters]]
+* [[Filters-and-Scopes]]
