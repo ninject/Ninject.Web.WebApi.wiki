@@ -29,3 +29,4 @@ Further Information on this topic:
 
 * [[Dependency Injection for filters]]
 * [[Filter Configurations]]
+* [[Filters-and-Scopes]]
