@@ -6,3 +6,26 @@ The WebApi itsself caches filters. Therefore the filter is not allowed to take a
 * Custom Scopes which life longer than the filter
 
 If you need a dependency in another scope e.g. InRequestScope that you must not reference it directly. In this case you must inject a Factory (e.g. with the Factory extension) and create the object during the evaluation of the filter.
+
+<pre class="syntax brush-csharp">
+```text
+public interface IMyObjectInRequestScopeFactroy
+{
+    IMyObjectInRequestScope CreateMyObjectInRequestScope();
+}
+
+public class MyFilter : AbstractActionFilter
+{
+    IMyObjectInRequestScopeFactory factory;
+
+    public MyFilter (IMyObjectInRequestScopeFactory factory)
+    {
+        this.factory = factory;
+    }
+    public override void OnActionExecuting(HttpActionContext actionContext)
+    {
+        this.factory.CreateMyObjectInRequestScope()
+    }
+}
+```
+</pre>
