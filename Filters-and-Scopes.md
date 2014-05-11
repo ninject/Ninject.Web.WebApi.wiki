@@ -7,8 +7,7 @@ The WebApi itsself caches filters. Therefore the filter is not allowed to take a
 
 If you need a dependency in another scope e.g. InRequestScope that you must not reference it directly. In this case you must inject a Factory (e.g. with the Factory extension) and create the object during the evaluation of the filter.
 
-<pre class="syntax brush-csharp">
-```text
+```c#
 public interface IMyObjectInRequestScopeFactroy
 {
     IMyObjectInRequestScope CreateMyObjectInRequestScope();
@@ -28,4 +27,3 @@ public class MyFilter : AbstractActionFilter
     }
 }
 ```
-</pre>
