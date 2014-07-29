@@ -1,4 +1,4 @@
-This extension is based on Ninject.Web.Common. The documentation of this package contains two chapters about how to setup a web application. Please choose the appropriate link for your project type:
+This extension is based on Ninject.Web.Common. The documentation of this package contains three chapters about how to setup a web application. Please choose the appropriate link for your project type:
 * [Setting up an IIS hosted web application](https://github.com/ninject/Ninject.Web.Common/wiki/Setting-up-an-IIS-hosted-web-application) 
 <br>If you are using Nuget install **Ninject.Web.WebApi.WebHost** instead of the package mentioned in that documentation.
 * [Setting up a self hosted web application](https://github.com/ninject/Ninject.Web.Common/wiki/Setting-up-a-self-hosted-web-application)
