@@ -4,8 +4,7 @@ First of all you have to create your filter class by implementing one of the fil
 
 The following example of a logging filter has a logger as dependency and can be configured with the level that is used to log.
 
-<pre class="syntax brush-csharp">
-```text
+```csharp
 public class LogFilter : AbstractActionFilter
 {
     private readonly ILog log;
@@ -41,14 +40,12 @@ public class LogFilter : AbstractActionFilter
     }
 }
 ```
-</pre>
 
 To apply this filter to an action or controller we need to specify a binding. But unlike other bindings, filters require that BindHttpFilter is used instead of the normal Bind. Additionally, the type of the filter you have to specify the filter scope. 
 
 In the example below the LogFilter is applied to every action and configured with the log level info.
 
-<pre class="syntax brush-csharp">
-```text
+```csharp
 public class LoggingModule : NinjectModule
 {
     public override void Load()
@@ -68,7 +65,6 @@ public class LoggingModule : NinjectModule
     }
 }
 ```
-</pre>
 
 Further Information on this topic:
 
