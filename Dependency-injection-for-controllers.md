@@ -2,29 +2,25 @@ In the previous step we already prepared anything that is necessary for controll
 
 Here is an example of a controller that has the welcome message service as dependency.
 
-<pre class="syntax brush-csharp">
-```text
-public class ValueController : ApiController
-{
-    private readonly IValueProvider valueProvider;
- 
-    public ValueController(IValueProvider valueProvider)
+    public class ValueController : ApiController
     {
-        this.valueProvider = valueProvider;
+        private readonly IValueProvider valueProvider;
+     
+        public ValueController(IValueProvider valueProvider)
+        {
+            this.valueProvider = valueProvider;
+        }
+     
+        public IEnumerable<string> Get()
+        {
+            return this.valueProvider.GetValues();
+        }
     }
- 
-    public IEnumerable<string> Get()
+     
+    public class WelcomeMessageServiceModule : NinjectModule
     {
-        return this.valueProvider.GetValues();
+        public override void Load()
+        {
+            this.Bind<IValueProvider>().To<ValueProvider>();
+        }
     }
-}
- 
-public class WelcomeMessageServiceModule : NinjectModule
-{
-    public override void Load()
-    {
-        this.Bind<IValueProvider>().To<ValueProvider>();
-    }
-}
-```
-</pre>
