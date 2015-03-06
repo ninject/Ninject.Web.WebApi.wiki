@@ -1,7 +1,7 @@
 In the previous examples you have already seen that a filter can be configured by adding one or more With statements to the binding configuration. But some times it is necessary to have different configurations for different actions. In this case it’s possible to get the configuration value from an attribute of the action or controller. The next example shows all new With overloads that come with the WebAPI extension.
 
-<pre class="syntax brush-csharp">
-```text
+
+```csharp
 [Log(LogLevel = Level.Debug)]
 void Index() {}
  
@@ -26,7 +26,7 @@ this.BindHttpFilter<LogFilter>(FilterScope.Action)
           (context, controllerContext, actionDescriptor) =>
                actionDescriptor.ActionName == "Index" ? Level.Info : Level.Warn);
 ```
-</pre>
+
 
 Further Information on this topic:
 
