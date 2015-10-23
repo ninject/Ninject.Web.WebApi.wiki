@@ -8,7 +8,7 @@ this.BindHttpFilter<LogFilter>(FilterScope.Controller)
  
 // LogFilter is applied to actions that have the LogAttribute
 this.BindHttpFilter<LogFilter>(FilterScope.Action)
-     .WhenActionHas<LogAttribute>()
+     .WhenActionMethodHas<LogAttribute>()
      .WithConstructorArgument("logLevel", Level.Info);
  
 // LogFilter is applied to all actions of the HomeController
